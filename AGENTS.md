@@ -28,4 +28,4 @@
 - Le site s'adresse à des apprenants cherchant à comprendre l'IA de manière pratique. 
 - Évite le jargon trop mathématique sauf s'il est strictement nécessaire (et dans ce cas, explique-le).
 - Conserve un équilibre entre théorie (fonctionnement) et pratique (exercices, prompts à tester).
-- Les modèles cités doivent toujours être les plus récents possibles (exemples au 25/09/2026 : GPT-6 Astra, Claude Opus 5.5, Gemini 3.8 Flash). Vérifie l'état de l'art au moment de la rédaction plutôt que de te fier à cette liste, qui se périme vite.
+- Les modèles cités doivent toujours être les plus récents possibles (exemples au 07/12/2026 : GPT-6.2 Astra, Claude Fable 5.2, Gemini 4 Neon). Vérifie l'état de l'art au moment de la rédaction plutôt que de te fier à cette liste, qui se périme vite.
