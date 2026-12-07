@@ -17,6 +17,8 @@ Diagnostic mis à jour après l'audit du 2026-09-25 (voir `AUDIT-2026-09-25.md` 
 - [x] ~~Actualiser le chiffre IEA dans `ia-responsable/empreinte-environnementale.mdx` avec le rapport de suivi d'avril 2026 (485 TWh en 2025, +17 %)~~ → corrigé, référence ajoutée aussi dans `ia-responsable/ressources-ia-responsable.mdx` par `pedagogue-ia101` (2026-08-11)
 - [x] ~~Ajouter un indicateur de dernière révision par page~~ → décidé de ne pas l'ajouter (2026-08-11) : redondant avec la page Nouveautés et le registre de fraîcheur, aurait ajouté de la maintenance sur 33 pages sans valeur claire pour le lecteur
 - [x] Créer une page "Nouveautés" / changelog pédagogique → `ressources/nouveautes.mdx` créée (2026-08-11), historique rétro-rempli depuis le lancement du cours (24/07/2026), ajoutée en fin du groupe « Références »
+- [x] Intégrer le basculement AI Act du 2 décembre 2026 (délai de grâce du marquage échu, nouvelles interdictions) dans `ia-responsable/cadre-reglementaire.mdx` (2026-12-07)
+- [ ] Mistral Large 4 : confirmer la fenêtre de contexte sur docs.mistral.ai avant de remplacer Large 3
 - [x] ~~Surveillance : OpenAI a révélé le nom "Astra" pour son prochain modèle majeur~~ → Astra confirmé et sorti sous le nom GPT-6 Astra le 03/09/2026, devient le modèle phare d'OpenAI (GPT-5.6 reste disponible en parallèle). Références mises à jour par `pedagogue-ia101` (2026-09-07) dans `fondamentaux/modeles-de-langage.mdx`, `fondamentaux/types-dia.mdx`, `fondamentaux/tokens-et-embeddings.mdx`, `prompt-engineering/chain-of-thought.mdx`, `context-engineering/fenetre-de-contexte.mdx`, `ressources/outils-et-plateformes.mdx`, `ressources/glossaire.mdx`
 
 ## 2. Engagement & découvrabilité
