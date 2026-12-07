@@ -21,6 +21,10 @@ Diagnostic mis à jour après l'audit du 2026-09-25 (voir `AUDIT-2026-09-25.md` 
 - [ ] Mistral Large 4 : confirmer la fenêtre de contexte sur docs.mistral.ai avant de remplacer Large 3
 - [x] ~~Surveillance : OpenAI a révélé le nom "Astra" pour son prochain modèle majeur~~ → Astra confirmé et sorti sous le nom GPT-6 Astra le 03/09/2026, devient le modèle phare d'OpenAI (GPT-5.6 reste disponible en parallèle). Références mises à jour par `pedagogue-ia101` (2026-09-07) dans `fondamentaux/modeles-de-langage.mdx`, `fondamentaux/types-dia.mdx`, `fondamentaux/tokens-et-embeddings.mdx`, `prompt-engineering/chain-of-thought.mdx`, `context-engineering/fenetre-de-contexte.mdx`, `ressources/outils-et-plateformes.mdx`, `ressources/glossaire.mdx`
 
+- [ ] Veille 2026-11-30 : trancher la hiérarchie de la famille Gemini 4 (Neon, Argon, Carbon, Hydrogen) et le statut de Gemini 3.8 Flash sur ai.google.dev
+- [ ] Veille 2026-11-30 : Mistral Large 4, confirmer la fenêtre de contexte (1 M annoncé vs 512 K exposés) sur mistral.ai avant de remplacer Mistral Large 3
+- [x] ~~Veille 2026-11-30 : AI Act, basculer la ligne « marquage lisible par machine » du 02/12/2026 en « En vigueur »~~ → fait par la veille du 2026-12-07 (PR #20)
+
 ## 2. Engagement & découvrabilité
 
 Le site donne du contenu gratuit mais n'a aucun mécanisme pour transformer les lecteurs en audience durable.
