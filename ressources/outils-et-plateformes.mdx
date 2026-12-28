@@ -33,13 +33,13 @@ Ces interfaces vous permettent d'interagir directement avec les grands modèles 
     L'interface conversationnelle d'OpenAI, donnant accès à la famille GPT-6, dont GPT-6.3 Astra, GPT-6.2 Sol et GPT-6 Luna selon l'offre et le déploiement en cours.
   </Card>
   <Card title="Claude" icon="robot" href="https://claude.ai">
-    L'assistant d'Anthropic basé sur les modèles Claude Fable 5.2, Opus 5.5, Sonnet 5.5 et Haiku 5.5, reconnu pour ses longues fenêtres de contexte.
+    L'assistant d'Anthropic basé sur les modèles Claude Fable 5.2, Opus 5.6, Sonnet 5.6 et Haiku 5.5, reconnu pour ses longues fenêtres de contexte.
   </Card>
   <Card title="Gemini" icon="gem" href="https://gemini.google.com">
     L'interface conversationnelle de Google donnant accès aux modèles Gemini, avec des capacités multi-modales natives et une intégration à l'écosystème Google.
   </Card>
-  <Card title="Mistral Le Chat" icon="comments" href="https://chat.mistral.ai">
-    Le chatbot de Mistral AI, startup française proposant des modèles ouverts et fermés compétitifs, particulièrement performants en français.
+  <Card title="Mistral Vibe (ex-Le Chat)" icon="comments" href="https://chat.mistral.ai">
+    L'assistant de Mistral AI, startup française aux modèles performants en français. Le Chat s'appelle Vibe depuis mai 2026 et propose les modes Work, Code et Chat.
   </Card>
 </CardGroup>
 
@@ -52,22 +52,22 @@ Pour intégrer les capacités des LLM directement dans vos applications, scripts
     L'API d'OpenAI donne accès à GPT-6.3 Astra, GPT-6.2 Sol et GPT-6 Luna, ainsi qu'aux modèles spécialisés pour l'audio et l'image.
   </Card>
   <Card title="Anthropic API" icon="code" href="https://console.anthropic.com">
-    L'API d'Anthropic expose Claude Fable 5.2, Opus 5.5, Sonnet 5.5 et Haiku 5.5. Tous acceptent jusqu'à 1 million de tokens de contexte.
+    L'API d'Anthropic expose Claude Fable 5.2, Opus 5.6, Sonnet 5.6 et Haiku 5.5. Tous acceptent jusqu'à 1 million de tokens de contexte.
   </Card>
   <Card title="Google AI Studio" icon="google" href="https://aistudio.google.com">
     Plateforme de prototypage gratuite de Google permettant d'accéder aux modèles Gemini, de tester des prompts et d'obtenir des clés API pour intégration.
   </Card>
   <Card title="Mistral API" icon="code" href="https://mistral.ai">
-    L'API de Mistral AI propose des modèles ouverts et optimisés (Mistral Small, Mistral Large 3, Devstral), avec une tarification compétitive et une conformité RGPD.
+    L'API de Mistral AI propose des modèles ouverts et optimisés (Mistral Small, Mistral Large 4), avec une tarification compétitive et une conformité RGPD.
   </Card>
   <Card title="Groq" icon="bolt" href="https://groq.com">
     Groq propose une inférence ultra-rapide de modèles open-source (Llama, Mixtral, Gemma) grâce à ses puces LPU dédiées, idéale pour des prototypes nécessitant de la réactivité.
   </Card>
   <Card title="DeepSeek API" icon="code" href="https://platform.deepseek.com">
-    L'API de **DeepSeek** donne accès à DeepSeek V4, un modèle à poids ouverts publié sous licence MIT, avec une fenêtre de contexte native d'1 million de tokens et une tarification très compétitive.
+    L'API de **DeepSeek** donne accès à DeepSeek V4.1 Flash, un modèle à poids ouverts publié sous licence MIT, qui accepte du texte et des images, avec une fenêtre de contexte d'1 million de tokens et une tarification très compétitive.
   </Card>
-  <Card title="Moonshot AI (Kimi)" icon="code" href="https://github.com/MoonshotAI/Kimi-K3">
-    L'API de **Moonshot AI** donne accès à Kimi K3, un modèle chinois à poids ouverts publié sous licence Modified MIT en juillet 2026, avec une fenêtre de contexte native de 1 048 576 tokens et une vision native.
+  <Card title="Moonshot AI (Kimi)" icon="code" href="https://huggingface.co/moonshotai/Kimi-K3.1-Pro">
+    L'API de **Moonshot AI** donne accès à Kimi K3.1 Pro, un modèle chinois à poids ouverts sous licence « Kimi K3.1 Pro License », avec une fenêtre de contexte de 1 048 576 tokens et une vision native.
   </Card>
   <Card title="Hugging Face Inference API" icon="face-smile" href="https://huggingface.co/inference-api">
     La plateforme Hugging Face permet d'accéder à des milliers de modèles open-source via une API unifiée, avec hébergement, fine-tuning et déploiement intégrés. Elle héberge par exemple les poids de **Muse Glimmer**, le modèle local ouvert publié par Meta en août 2026.
@@ -94,7 +94,7 @@ Ces bibliothèques et frameworks facilitent la construction d'applications compl
 </CardGroup>
 
 <Note>
-  **Sélection vérifiée le 25 septembre 2026.** Les modèles, tarifs et niveaux gratuits changent vite. Consultez la documentation officielle avant un choix de production.
+  **Sélection vérifiée le 25 septembre 2026** (Claude, Mistral, DeepSeek, Kimi, Helicone et Grok Build revérifiés le 28 décembre 2026). Les modèles, tarifs et niveaux gratuits changent vite. Consultez la documentation officielle avant un choix de production.
 </Note>
 
 ## Outils RAG et bases vectorielles
@@ -128,7 +128,7 @@ Tester, surveiller et évaluer les performances de vos pipelines LLM en producti
     Plateforme de débogage et d'observabilité de LangChain permettant de tracer, évaluer et monitorer les chaînes et agents LLM en développement comme en production.
   </Card>
   <Card title="Helicone" icon="chart-line" href="https://www.helicone.ai">
-    Proxy d'observabilité open-source pour les APIs LLM offrant logging, monitoring des coûts, analyse des performances et gestion du cache en quelques lignes de code.
+    Proxy d'observabilité open-source pour les APIs LLM offrant logging, monitoring des coûts, analyse des performances et gestion du cache en quelques lignes de code. Racheté par Mintlify en mars 2026, il est désormais en mode maintenance (sécurité, correctifs, nouveaux modèles).
   </Card>
   <Card title="Braintrust" icon="brain" href="https://www.braintrust.dev">
     Plateforme d'évaluation continue pour les applications LLM, permettant de comparer des prompts, modèles et pipelines sur des jeux de données métier réels.
@@ -146,8 +146,8 @@ Ces environnements facilitent l'expérimentation avec les LLM, que vous préfér
   <Card title="Jupyter" icon="book" href="https://jupyter.org">
     L'environnement de notebooks interactifs de référence pour la data science et l'expérimentation IA, disponible localement ou via JupyterHub en entreprise.
   </Card>
-  <Card title="Cursor" icon="cursor" href="https://www.cursor.com">
-    Éditeur de code basé sur VS Code intégrant nativement des LLM pour la complétion, l'explication et la modification du code, idéal pour développer des applications IA.
+  <Card title="Grok Build (ex-Cursor)" icon="cursor" href="https://www.cursor.com">
+    Cursor s'appelle Grok Build depuis novembre 2026, après son rachat par SpaceX. Éditeur de code basé sur VS Code intégrant nativement des LLM pour la complétion, l'explication et la modification du code, idéal pour développer des applications IA.
   </Card>
   <Card title="VS Code + GitHub Copilot" icon="microsoft" href="https://github.com/features/copilot">
     L'extension GitHub Copilot transforme VS Code en environnement de développement assisté par IA, avec complétion de code, génération de tests et chat contextuel.
